@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# macOS metadata
+.DS_Store
+
+# Claude Code local config
+.claude/
+
+# Experiment scratch files
+typo-token-cost-study/inflight.txt
+typo-token-cost-study/learnings.txt

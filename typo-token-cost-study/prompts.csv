@@ -1,0 +1,121 @@
+prompt_id,category,typo_level,text
+1,factual,clean,What is the capital of France?
+1,factual,light,What is hte capital of France?
+1,factual,moderate,What is the ccapital of Fance?
+1,factual,heavy,What is th capital of arFnce?
+2,factual,clean,What year did World War II end?
+2,factual,light,What year did World War II end?
+2,factual,moderate,What year did World Warr II eend?
+2,factual,heavy,What year did World War II end?
+3,factual,clean,How many planets are in the solar system?
+3,factual,light,Hw many planets are in the solar system?
+3,factual,moderate,How many planets are in the sola system?
+3,factual,heavy,Hoow many planets are in the solar stysem?
+4,factual,clean,What is the chemical symbol for gold?
+4,factual,light,What is the chemical symbol for gold?
+4,factual,moderate,What is the chemilac symbol for gold?
+4,factual,heavy,hWa is ht chemical symbol for gold?
+5,factual,clean,Who wrote Romeo and Juliet?
+5,factual,light,Who wrtoe Romeo and Juliet?
+5,factual,moderate,Who wreto Romeo and Jiluet?
+5,factual,heavy,Wh wrote Romeo and Juliet?
+6,factual,clean,What is the largest ocean on Earth?
+6,factual,light,What is the largest ocean on Earth?
+6,factual,moderate,What is the largestt oean on Earth?
+6,factual,heavy,What is tthe largest ocean on Earth?
+7,factual,clean,How many continents are there on Earth?
+7,factual,light,How many continents are there on Earth?
+7,factual,moderate,oHw many conitnents aer thre on Earth?
+7,factual,heavy,Ho many continents are there on Earhht?
+8,factual,clean,What is the approximate speed of light in kilometers per second?
+8,factual,light,What is hte approximate speed of light in kilometers per second?
+8,factual,moderate,What is the approximate speed of light in kilometers per escond?
+8,factual,heavy,What is the aapproximmate speede of light in kilometers per second?
+9,factual,clean,Who painted the Mona Lisa?
+9,factual,light,Who painted the Mona Lisa?
+9,factual,moderate,Who painted thee Mona Lisa?
+9,factual,heavy,Who painted the Mona Lisa?
+10,factual,clean,What is the boiling point of water in degrees Celsius?
+10,factual,light,Waht is the boiling point of water in degrees Celsius?
+10,factual,moderate,What is teh boiling point of waterr in degrees Celsius?
+10,factual,heavy,hWt is the boiling potni of water in degrees Celsius?
+11,instruction,clean,Summarize the following in one sentence: The sun is a star at the center of our solar system that provides heat and light to Earth.
+11,instruction,light,Summarize the following in one sentence: The sun is a star at the center of our solar system that provides heat annd gilht to Earth.
+11,instruction,moderate,Summarize the following in one sentecne: The sun is a star at the center of oru solar system that provides heat and lightt to Earth.
+11,instruction,heavy,Summarize he followgni in one sentence: The snu is a star at the ceenr of our solar system that rpovides aehht and ligth to Eaht.
+12,instruction,clean,List three benefits of regular exercise in bullet points.
+12,instruction,light,List three benefits of regular exercise in bullet points.
+12,instruction,moderate,List three benefits of regular exercise in bullet points.
+12,instruction,heavy,List three benifets of rugaler exercise in bullet points.
+13,instruction,clean,"Translate the following to Spanish: Good morning, how are you today?"
+13,instruction,light,"Translate the following to Spanish: Good morning, how are you today?"
+13,instruction,moderate,"Translate the following to Spaniish: Good morninng, how are you today?"
+13,instruction,heavy,"Tarnslate tthe following to Spasin: Good morning, how are you today?"
+14,instruction,clean,Rewrite the following sentence in passive voice: The dog chased the cat.
+14,instruction,light,Rewrite the following sentence in passive voice: The dog chased the cat.
+14,instruction,moderate,Rewrite the following sentene in passive voice: Thhe dog chased the cat.
+14,instruction,heavy,Rewrite the following sentence in passive voice: Teh dog chased the cat.
+15,instruction,clean,Convert the following temperature from Fahrenheit to Celsius: 98.6 degrees Fahrenheit.
+15,instruction,light,Convert the following temperature from Fahrenieht to Celsius: 98.6 degrees Fahrenheit.
+15,instruction,moderate,Convert the following temperature frrom Fahrenheit to Celsius: 98.6 degrees Fahrenheit.
+15,instruction,heavy,Convert the folloowing temperature from Fahnerheit to Celsius: 98.6 degrees Fahrenheit.
+16,instruction,clean,"Summarize the following in one sentence: Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and glucose."
+16,instruction,light,"Summarize he following in one sentence: Photosynthesis is the process by which plants use sunlight, water, and carbon dioxedi to produce oxygen and glucose."
+16,instruction,moderate,"Smmarize the following in one sentence: Photosynthesis is the processs by which plants use sunlight, water, adn carbon dioxide to produce oxygen and glucose."
+16,instruction,heavy,"Summarize the following in one snntence: Photosynthesis is the process by which plants uesu snlhgit, wateer, andd carbon dxiide to produce oxygen and glucose."
+17,instruction,clean,List the steps to make a peanut butter sandwich in the correct order.
+17,instruction,light,List the steps to make a peanut butter sandwich in the correct order.
+17,instruction,moderate,List the steps to make a peanut butter sandwich in the correct order.
+17,instruction,heavy,List et steps to mmake a peanut butter sandwich in teh correct order.
+18,instruction,clean,"Rewrite this sentence to be more formal: Hey, can you help me out with this problem?"
+18,instruction,light,"Rewrite this sentence to be moe formal: Hey, can you help me out with this problem?"
+18,instruction,moderate,"Rewrite this sentence to be more fromal: Hey, can ou help me out with this problem?"
+18,instruction,heavy,"Reirwte this sentence to be more formal: Hey, can you help me out with this problem?"
+19,instruction,clean,Summarize the following in one sentence: The Great Wall of China was built over many centuries to protect Chinese states against invasions from the north.
+19,instruction,light,Summarize the following in one sentence: The Great Wall of China was built over many centurries to protect Chinee states against invasions from the north.
+19,instruction,moderate,Summarie the following in one sentence: The Great Wall of China was built ovr many centuries to protect Chinese states agianst invasions ffrom the north.
+19,instruction,heavy,Summarize teh following in ooe setecne: The Greta Wall of Chani was built over many centurie to prtoect Chinese states against invaisons from the north.
+20,instruction,clean,Convert the following statement to a question: The meeting starts at three o clock in the afternoon.
+20,instruction,light,Convert the following statement to a question: The meeting starts at three o clock in the afternoon.
+20,instruction,moderate,Convert the following statement to a question: The meeting starts at three o clock in hte afternoon.
+20,instruction,heavy,Convert the following statement to a question: The meetingg starts at three o clock in the afternoon.
+21,reasoning,clean,"If a train travels at 60 miles per hour for 2 hours, how far does it travel in total?"
+21,reasoning,light,"If a train travels at 60 miles per hour for 2 huors, how far does it travel in total?"
+21,reasoning,moderate,"If a trani travels at 60 miles epr hour for 2 hours, how far does it travel in totall?"
+21,reasoning,heavy,"If a train travels at 60 miles per hour for 2 houurs, wohw far does it trevael in tottla?"
+22,reasoning,clean,"A store sells apples for 50 cents each. If you buy 12 apples, how much do you spend in total?"
+22,reasoning,light,"A store sells apples for 50 cents each. If you buy 12 apples, how much do you spend in total?"
+22,reasoning,moderate,"A store ssells apples for 50 ctnes each. If you byu 12 apples, how much do you spend in total?"
+22,reasoning,heavy,"A store slels aapplees for 50 cents each. If uy buy 12 apples, how much do you ppsend in tootl?"
+23,reasoning,clean,"If today is Wednesday and you add 10 days, what day of the week will it be?"
+23,reasoning,light,"If today is Wednesday and you add 10 days, what day of the week will it be?"
+23,reasoning,moderate,"If today is Wednesday and you dad 10 days, what day of th week will it be?"
+23,reasoning,heavy,"If dotay is Wednesday a you add 10 days, wat day of ht wekk ilwl it be?"
+24,reasoning,clean,A rectangle has a length of 8 meters and a width of 5 meters. What is its total area?
+24,reasoning,light,A rectangle has a length of 8 meters and a width of 5 meters. What is itts total area?
+24,reasoning,moderate,A rectangle has a length of 8 meters and a wtdih of 5 meters. What is its total arae?
+24,reasoning,heavy,A rectangle has a length of 8 meetters and a widdth of 5 meters. WWhat is its total area?
+25,reasoning,clean,"If a recipe needs 2 cups of flour to make 12 cookies, how many cups of flour are needed to make 36 cookies?"
+25,reasoning,light,"If a recipe nesde 2 cups of flour to make 12 cookies, how many cups of flour are needed to make 36 cookies?"
+25,reasoning,moderate,"If a recipe eends 2 cups of flour to make 12 cookies, how many cups of flour rae needed to make 36 cookies?"
+25,reasoning,heavy,"If a recipe need 2 ucps of fluuor to make 12 cookies, how amyn cupsss of flrou are needed to make 36 cookies?"
+26,reasoning,clean,A car uses 5 liters of fuel per 100 kilometers. How much fuel does it need for a 300 kilometer trip?
+26,reasoning,light,A car uses 5 liters of fuel per 100 kilometers. How much fuel does it need for a 300 kilometer trip?
+26,reasoning,moderate,A car uses 5 liters of fleu per 100 kilometers. How mcuh fuel does it need for a 300 kilometer trip?
+26,reasoning,heavy,A crar uses 5 liters of uel r 100 klemoters. Hoow much fuel does it need for a 300 kilometer trip?
+27,reasoning,clean,"If John is twice as old as Mary, and Mary is 15 years old, how old is John right now?"
+27,reasoning,light,"If John is twice as old as Mary, and Mary is 15 yeras old, hwo old is John right now?"
+27,reasoning,moderate,"If John is twice as old as Mary, and Mary is 15 years old, how old is John rihgt now?"
+27,reasoning,heavy,"If ohhn is twice as old as Mary, and Mary is 15 years old, ohhw o is Joohn right noww?"
+28,reasoning,clean,A square has a perimeter of 20 centimeters. What is the length of each individual side?
+28,reasoning,light,A square has a perimeter of 20 centimeters. What is the length of each individual side?
+28,reasoning,moderate,A square has a perimeter of 20 centimeters. What is teh length of eahc individual side?
+28,reasoning,heavy,A sqquae has a perimeter of 20 centimeters. Whaat is the legth of each individual sidee?
+29,reasoning,clean,"If you invest 1000 dollars at a 5 percent annual interest rate, how much interest do you earn after one year?"
+29,reasoning,light,"If you invest 1000 dollars at a 5 percent annual interest rate, hoow much interest do you earn after one year?"
+29,reasoning,moderate,"If you invest 1000 dollars at a 5 percent annual interest rate, hwo much interest do you earn afetr one yrae?"
+29,reasoning,heavy,"If you inveest 1000 dollars at a 5 ppercen annual niiterest rrate, how much intteerst do you raen after one year?"
+30,reasoning,clean,"A classroom has 30 students total. If 40 percent of them are girls, how many boys are in the class?"
+30,reasoning,light,"A cclassroom has 30 students total. If 40 pecrent of them are girls, how many boys are in the class?"
+30,reasoning,moderate,"A classroom has 30 students total. If 40 percent of tthem are irls, how many boys are in the clss?"
+30,reasoning,heavy,"A classroom has 30 students toattl. If 40 percent of them are girls, how many boys are in the lcas?"

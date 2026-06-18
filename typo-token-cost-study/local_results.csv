@@ -1,0 +1,5 @@
+prompt_id,typo_level,category,latency_seconds,output_text,output_chars,output_words
+,,,58.12692880630493,The capital of France is Paris.,31,6
+,,,0.42244601249694824,The capital of France is Paris.,31,6
+,,,0.41565585136413574,The capital of France is Paris.,31,6
+,,,0.41825008392333984,The capital of France is Paris.,31,6
